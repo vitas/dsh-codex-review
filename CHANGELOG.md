@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.4.1] - 2026-12-02
+
+- Verify plugin startup with DeepSeek Harness `0.2.2-rc.5` and run the offline test suite.
+- Document the verified DSH runtime for this compatibility release.
+
 ## 0.4.0
 
 - **`/review reset` forgets the reviewer.** The shared reviewer is one

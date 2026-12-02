@@ -1,5 +1,7 @@
 # dsh-codex-review
 
+Verified with DeepSeek Harness `0.2.2-rc.5` (host startup and offline tests).
+
 Announced in the DeepSeek Harness community: [Show Your Plugins! #8596](https://github.com/deepseek-ai/deepseek-harness/discussions/8596).
 
 A deterministic `/review` command for DeepSeek Harness: it sends the current
